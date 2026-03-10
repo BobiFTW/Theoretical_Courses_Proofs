@@ -1,0 +1,13 @@
+# Archives and compressed bundles
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Windows Alternate Data Stream artifacts
+*:Zone.Identifier
+
+# OS noise
+.DS_Store
+Thumbs.db
