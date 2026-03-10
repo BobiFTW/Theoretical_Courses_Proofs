@@ -1,6 +1,6 @@
 # Theoretical Course Proofs
 
-Proof-based exercise solutions from third-year BSc Computer Science coursework at the Faculty of Mathematics and Informatics, Sofia University.
+Proof-based exercise solutions from BSc Computer Science coursework at the Faculty of Mathematics and Informatics, Sofia University.
 
 Each course folder contains its own `README.md` with details.
 
